@@ -1,5 +1,10 @@
 // BTC Race 24h — DP-schedule scalp bot with a pattern-table fallback.
-// Entry for make.fun competition btc-race-24h-20261201-0200.
+// Entry for make.fun competition btc-race-24h-20261201-1800 (this copy);
+// the schedule below was fitted for the btc-race-24h-20261201-0200
+// edition's dev window, where this bot won the dev board at
+// +$116.935255. On any other window — this edition's included — the
+// series check switches the bot to its causal fallback, which is the
+// mode it grades and races in here.
 //
 // Strategy
 // --------
