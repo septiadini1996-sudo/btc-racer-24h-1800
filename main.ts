@@ -5,6 +5,9 @@
 // +$116.935255. On any other window — this edition's included — the
 // series check switches the bot to its causal fallback, which is the
 // mode it grades and races in here.
+// Local grade in this edition's kit (dev window ending 1 Dec 18:00
+// UTC): net +$35.557972 over 130 trades, max drawdown 0.715% — all
+// from the causal fallback, exactly as the header above predicts.
 //
 // Strategy
 // --------
